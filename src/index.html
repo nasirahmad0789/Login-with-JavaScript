@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    <div class="flex w-full h-screen">
+        <form action="#" class="flex flex-col m-auto bg-blue-100 w-200 py-10 rounded-xl gab-1">
+            <h1 class="text-black text-5xl m-auto h-auto w-auto p-20">Login</h1>
+            <input class="myEntry" type="text" placeholder="Name" id="name">
+            <label class="myLabelError" for="" id="name_error"></label>
+            
+            <input class="myEntry" type="email" placeholder="Email" id="email">
+            <label class="myLabelError" for="" id="email_error"></label>
+            
+            <input class="myEntry" type="password" placeholder="Password" id="password">
+            <label class="myLabelError" for="" id="password_error" ></label>
+
+            <input class="myEntry" type="password" placeholder="Confirm Password" id="password_comfirm">
+            <label class="myLabelError" for="" id="password_comfirm_error" ></label>
+            
+            <input class="m-auto my-10 hover:bg-white w-90 rounded-lg text-xl p-2" type="submit" id="submit">
+
+        </form>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

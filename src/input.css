@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+@layer components{
+    .myEntry{
+        @apply m-auto my-2 border border-3 border-white rounded-lg p-2 w-90;
+    }
+    .myEntryError{
+        @apply m-auto my-2 border border-3 border-red-600 text-red-600 rounded-lg p-2 w-90;
+    }
+    .myEntryPass{
+        @apply m-auto my-2 border border-3 border-green-400 text-black rounded-lg p-2 w-90;
+    }
+    .myLabelError{
+        @apply mx-auto mb-5 mt-[-0.5rem] text-red-500;
+    }
+}
+
